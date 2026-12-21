@@ -1,0 +1,44 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://wavssabaekeiko-star.github.io/kobunsho-iiif/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "none": [
+      "古文書22"
+    ]
+  },
+  "items": [
+    {
+      "id": "https://wavssabaekeiko-star.github.io/kobunsho-iiif/canvas/p1",
+      "type": "Canvas",
+      "label": {
+        "none": [
+          "22"
+        ]
+      },
+      "width": 790,
+      "height": 857,
+      "items": [
+        {
+          "id": "https://wavssabaekeiko-star.github.io/kobunsho-iiif/page/p1/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://wavssabaekeiko-star.github.io/kobunsho-iiif/annotation/p1-image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://wavssabaekeiko-star.github.io/kobunsho-iiif/22.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "width": 790,
+                "height": 857
+              },
+              "target": "https://wavssabaekeiko-star.github.io/kobunsho-iiif/canvas/p1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
